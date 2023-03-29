@@ -1,1 +1,0 @@
-Formulación de la situación problema
