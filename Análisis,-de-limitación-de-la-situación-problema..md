@@ -1,0 +1,1 @@
+Ya tengo mejor la idea de con que material lo voy a hacer seria el paple ya que es mas liviano y puede que sea mas liviano y puede que vuele mas por que si lo ago con icopor o pet puede que sea tan pesadito que del peso no pueda volar bien.
