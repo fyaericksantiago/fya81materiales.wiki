@@ -9,5 +9,5 @@
 
 [CARACTERÍSTICAS DEL AVIÓN](Full-URL-of_wiki-page)
 
-[PARTES DE UN AVIÓN](Full-URL-of_wiki-page)
+
 
